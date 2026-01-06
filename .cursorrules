@@ -1,0 +1,28 @@
+# Developer Environment & Rules
+
+## Environment
+- OS: macOS (Apple Silicon)
+- Workspace: Desktop
+- Container: OrbStack
+- Tools: jq, tree, yt-dlp, ffmpeg, ollama, volta, uv
+
+## Python Rules (STRICT)
+- Use `uv` for package management.
+- NO `pip install`, NO `venv`, NO `pyenv`.
+- Setup: `uv init`
+- Add deps: `uv add <pkg>`
+- Run: `uv run python script.py`
+
+## Node.js Rules
+- Use `Volta` for version management.
+- NO `nvm`.
+- Install via `volta install node@<version>`.
+
+## CLI Tools
+- JSON: Use `jq` for parsing/formatting.
+- Files: Use `tree` to show structure.
+- Video: `ffmpeg` and `yt-dlp` are available.
+
+## AI Context
+- Local LLMs: ollama-app, lm-studio are installed.
+- Aliases: `onsei` (whisper), `mm` (obsidian).

@@ -1,0 +1,16 @@
+# macOS junk files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+ Thumbnails
+._*
+
+# Files that might contain sensitive info (just in case)
+.env
+*.pem
+*.key
+
+# Editor/IDE specific files (Optional)
+.vscode/
+.idea/
