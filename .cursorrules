@@ -3,7 +3,7 @@
 ## Environment
 - OS: macOS (Apple Silicon)
 - Workspace: Desktop
-- Container: OrbStack
+- Container: Docker
 - Tools: jq, tree, yt-dlp, ffmpeg, ollama, volta, uv
 
 ## Python Rules (STRICT)
@@ -25,4 +25,3 @@
 
 ## AI Context
 - Local LLMs: ollama-app, lm-studio are installed.
-- Aliases: `onsei` (whisper), `mm` (obsidian).
